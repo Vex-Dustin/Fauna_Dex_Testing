@@ -1,0 +1,62 @@
+[
+  {
+    "id": "komodo",
+    "name": "Komodo",
+    "scientificName": "Varanus komodoensis",
+    "category": "Reptil",
+    "habitat": "Savana dan hutan kering",
+    "origin": "Nusa Tenggara Timur",
+    "conservationStatus": "Terancam Punah",
+    "description": "Kadal terbesar di dunia yang hanya hidup di beberapa pulau di Nusa Tenggara Timur.",
+    "funFact": "Dapat tumbuh hingga sekitar 3 meter dan memiliki indra penciuman yang sangat tajam.",
+    "image": "assets/images/komodo.jpg"
+  },
+  {
+    "id": "harimau_sumatera",
+    "name": "Harimau Sumatera",
+    "scientificName": "Panthera tigris sumatrae",
+    "category": "Mamalia",
+    "habitat": "Hutan hujan tropis",
+    "origin": "Sumatera",
+    "conservationStatus": "Kritis",
+    "description": "Subspesies harimau terkecil yang memiliki warna loreng paling gelap dan endemik Pulau Sumatera.",
+    "funFact": "Harimau Bali dan Jawa sudah punah, sehingga ini satu-satunya harimau yang tersisa di Indonesia.",
+    "image": "assets/images/harimau_sumatera.jpg"
+  },
+  {
+    "id": "orangutan_kalimantan",
+    "name": "Orangutan Kalimantan",
+    "scientificName": "Pongo pygmaeus",
+    "category": "Mamalia",
+    "habitat": "Hutan hujan dataran rendah",
+    "origin": "Kalimantan",
+    "conservationStatus": "Kritis",
+    "description": "Kera besar berambut oranye kemerahan yang menghabiskan sebagian besar hidupnya di atas pepohonan.",
+    "funFact": "Kata orangutan berasal dari bahasa Melayu yang berarti manusia hutan.",
+    "image": "assets/images/orangutan_kalimantan.jpg"
+  },
+  {
+    "id": "elang_jawa",
+    "name": "Elang Jawa",
+    "scientificName": "Nisaetus bartelsi",
+    "category": "Burung",
+    "habitat": "Hutan pegunungan",
+    "origin": "Pulau Jawa",
+    "conservationStatus": "Terancam Punah",
+    "description": "Burung pemangsa endemik Jawa dengan jambul khas yang menonjol di mahkota kepalanya.",
+    "funFact": "Ditetapkan sebagai satwa langka nasional dan menjadi inspirasi lambang Garuda Pancasila.",
+    "image": "assets/images/elang_jawa.jpg"
+  },
+  {
+    "id": "maleo",
+    "name": "Maleo",
+    "scientificName": "Macrocephalon maleo",
+    "category": "Burung",
+    "habitat": "Hutan dan pantai berpasir hangat",
+    "origin": "Sulawesi",
+    "conservationStatus": "Terancam Punah",
+    "description": "Burung endemik Sulawesi yang memanfaatkan panas bumi atau pasir pantai untuk menetaskan telurnya.",
+    "funFact": "Ukuran telur Maleo mencapai 5 kali lipat telur ayam biasa, dan anaknya langsung bisa terbang setelah menetas.",
+    "image": "assets/images/maleo.jpg"
+  }
+]
